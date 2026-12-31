@@ -1,0 +1,20 @@
+Código-fonte do motor da VPN que vai junto com o RCM
+
+O RCM traz o OvpnLane 0.0.5 (ovpnlane.exe), sem nenhuma mudança nossa.
+Ele e o OpenVPN 3 Core, que fica dentro dele, têm a licença Mozilla Public License 2.0.
+A licença pede que o código esteja ao alcance de quem recebe o programa. Por isso ele está aqui.
+
+ovpnlane-0.0.5.tar.gz
+  O OvpnLane, de https://github.com/debba/ovpnlane/tree/v0.0.5
+  SHA-256: 3ebed216d6610c01b758fab9a3567ef134d7f96d3e30db68e315ba0eb17429b2
+
+openvpn-connect-sys-0.1.1.crate
+  O OpenVPN 3 Core, com as correções usadas pelo OvpnLane, de https://crates.io/crates/openvpn-connect-sys/0.1.1
+  SHA-256: afb994928db44142b720af903d1387db28211af579f1ef07dba1c6b807f2d3e8
+
+openvpn-connect-0.1.1.crate
+  A ligação entre os dois, de https://crates.io/crates/openvpn-connect/0.1.1
+  SHA-256: 7e35dc1ac22b743b69a3e0713c2810c58db9431ebb7932d431e0945a341ee107
+
+Os arquivos .crate são pacotes compactados comuns: abrem como um .tar.gz.
+As licenças de todas as partes estão na pasta "licencas" do programa instalado.
